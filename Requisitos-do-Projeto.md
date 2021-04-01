@@ -1,1 +1,0 @@
-[Requisitos do Projeto](https://github.com/juliobonon/kepp/blob/main/docs/Requisitos%20do%20Projeto%20Kepp.xlsx)
