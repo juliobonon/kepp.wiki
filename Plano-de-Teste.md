@@ -1,1 +1,0 @@
-[Plano de Teste](https://github.com/juliobonon/kepp/blob/main/docs/Plano%20de%20Teste%20-%20exemplo%201.xlsx)
